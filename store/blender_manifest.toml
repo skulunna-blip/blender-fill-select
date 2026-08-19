@@ -1,0 +1,19 @@
+# Fill Select Between — 官方扩展清单
+# 提交到 extensions.blender.org 前，检查 id 未被占用、版本号正确。
+schema_version = "1.0.0"
+id = "fill_select_between"
+version = "1.1.1"
+name = "Fill Select Between"
+tagline = "Select faces between two edge loops or a closed loop"
+maintainer = "lunna-sku <skulunna@gmail.com>"
+# 审核要求：Report Issues 用的 bug tracker 链接
+support = "https://github.com/skulunna-blip/blender-fill-select/issues"
+# 可选：扩展主页/源码
+website = "https://github.com/skulunna-blip/blender-fill-select"
+type = "add-on"
+tags = ["Modeling", "Mesh"]
+blender_version_min = "4.2.0"
+license = ["SPDX:GPL-3.0-or-later"]
+copyright = [
+    "2024-2026 lunna-sku",
+]
